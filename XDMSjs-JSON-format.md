@@ -40,18 +40,28 @@ XDSM diagrams are described as follows:
 `node-id` has to correspond to a node identifier `string`
 
 ## Workflow
-The `workflow` structure is a nested structure where
+The `workflow` structure is a nested structure where A, B, C denotes node ids
 * [A, B, C] corresponds to the serial execution of A, B and C
-* [A, [B,C]] corresponds to a loop controlled by A containing the serial execution of B and C
+* [A, [B, C]] corresponds to a loop controlled by A containing the serial execution of B and C
 * [A, {"parallel": [B, C]}] corresponds to a loop controlled by A containing the parallel execution of B and C
-
+To some extent, A, B and C can be replaced by those structures to express more complex workflow, such as:
 ```javascript
-[
-  <>, ...
-  [node-id, node-id, ...]
-  {"parallel"}
+["Opt", 
+   ["MDA",
+    [
+      "Dis1",
+      { paralell: ["Dis2", "Dis3"] }
+    ],
+    "ObjCstr"
+   ] 
 ]
 ```
+meaning the optimizer Opt loops on:
+* the call to an MDA consisting of a loop on:
+** Discipline1 execution then
+** the parallel execution of Disicpline2 and Discipline3 
+* then the call to objective and constraint function. 
+
 ## Optimization Problem description
 The `optpb` key exists to pass a description of the optimization problem to be used to be displayed in tooltip-like window when optimization node is clicked (Note: a fixed-width font is used to allow basic formatting).
 
