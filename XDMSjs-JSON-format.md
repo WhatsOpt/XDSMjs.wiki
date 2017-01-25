@@ -43,7 +43,7 @@ XDSM diagrams are described as follows:
 The `workflow` structure is a nested structure where A, B, C denotes node ids
 * [A, B, C] corresponds to the serial execution of A, B and C
 * [A, [B, C]] corresponds to a loop controlled by A containing the serial execution of B and C
-* [A, {"parallel": [B, C]}] corresponds to a loop controlled by A containing the parallel execution of B and C
+* [A, [{"parallel": [B, C]}]] corresponds to a loop controlled by A containing the parallel execution of B and C
 To some extent, A, B and C can be replaced by those structures to express more complex workflow, such as:
 ```javascript
 ["Opt", 
