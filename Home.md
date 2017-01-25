@@ -1,4 +1,4 @@
 # XDSMjs
 
-[[JSON format]]
+[[XDMSjs JSON format description]]
 
