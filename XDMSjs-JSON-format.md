@@ -25,5 +25,4 @@ XDSM diagrams are described as follows:
 ## Workflow
 
 ## OptPb
-
 The idea is to pass a description of the optimization problem to be used to be displayed in tooltip-like window when optimization node is clicked.
