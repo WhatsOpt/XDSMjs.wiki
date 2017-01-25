@@ -19,7 +19,6 @@ XDSM diagrams are described as follows:
 * If an `xdsm-id` is not referenced in a another xdsm structure the corresponding diagram will not be drawn. 
 
 ## Nodes
-A node is described with:
 ```javascript
 {
   "id": <string>
@@ -27,6 +26,9 @@ A node is described with:
   "name": <string>
 }
 ```
+`id` has to be a unique string within the nodes list.
+`type` is a string choosen within: "analysis", "optimization", "mdo", "function", "metamodel"
+`name` label of the node
 ## Edges
 ```javascript
 {
@@ -53,3 +55,5 @@ The `workflow` structure is a nested structure where
 ## Optimization Problem description
 The `optpb` key exists to pass a description of the optimization problem to be used to be displayed in tooltip-like window when optimization node is clicked (Note: a fixed-width font is used to allow basic formatting).
 
+## Names basic typesetting 
+Names consists of characters [a-zA-Z0-9,]. A basic typesetting is applied to node and edge names: '_' character is used to subscript and '^' is used to superscript following text.  
