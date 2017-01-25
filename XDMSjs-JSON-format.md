@@ -4,10 +4,10 @@ XDSM diagrams are described as follows:
 {
   <xdsm-id> :
     {
-      nodes: [<node>, ...]
-      edges: [<edge>, ...]
-      workflow: <workflow-struct>
-      optpb: "string"
+      "nodes": [<node>, ...]
+      "edges": [<edge>, ...]
+      "workflow": <workflow-struct>
+      "optpb": <string>
     },
   ...
 }
@@ -19,10 +19,37 @@ XDSM diagrams are described as follows:
 * If an `xdsm-id` is not referenced in a another xdsm structure the corresponding diagram will not be drawn. 
 
 ## Nodes
-
+A node is described with:
+```javascript
+{
+  "id": <string>
+  "type": <type>
+  "name": <string>
+}
+```
 ## Edges
+```javascript
+{
+  "from": <node-id>
+  "to": <node-id>
+  "name": <string>
+}
+```
+`node-id` has to correspond to a node identifier `string`
 
 ## Workflow
+The `workflow` structure is a nested structure where
+* [A, B, C] corresponds to the serial execution of A, B and C
+* [A, [B,C]] corresponds to a loop controlled by A containing the serial execution of B and C
+* [A, {"parallel": [B, C]}] corresponds to a loop controlled by A containing the parallel execution of B and C
 
-## OptPb
-The idea is to pass a description of the optimization problem to be used to be displayed in tooltip-like window when optimization node is clicked.
+```javascript
+[
+  <>, ...
+  [node-id, node-id, ...]
+  {"parallel"}
+]
+```
+## Optimization Problem description
+The `optpb` key exists to pass a description of the optimization problem to be used to be displayed in tooltip-like window when optimization node is clicked (Note: a fixed-width font is used to allow basic formatting).
+
