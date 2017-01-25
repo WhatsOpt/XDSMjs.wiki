@@ -57,9 +57,7 @@ To some extent, A, B and C can be replaced by those structures to express more c
 ]
 ```
 meaning the optimizer Opt loops on:
-* the call to an MDA consisting of a loop on:
-** Discipline1 execution then
-** the parallel execution of Disicpline2 and Discipline3 
+* the call to an MDA consisting of a loop on: Discipline1 execution then the parallel execution of Disicpline2 and Discipline3 
 * then the call to objective and constraint function. 
 
 ## Optimization Problem description
