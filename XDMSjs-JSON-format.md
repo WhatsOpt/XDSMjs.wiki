@@ -50,7 +50,7 @@ To some extent, A, B and C can be replaced by those structures to express more c
    ["MDA",
     [
       "Dis1",
-      { paralell: ["Dis2", "Dis3"] }
+      { parallel: ["Dis2", "Dis3"] }
     ],
     "ObjCstr"
    ] 
