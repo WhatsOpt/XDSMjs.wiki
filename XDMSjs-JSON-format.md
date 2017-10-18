@@ -4,9 +4,9 @@ XDSM diagrams are described as follows:
 {
   <xdsm-id> :
     {
-      "nodes": [<node>, ...]
-      "edges": [<edge>, ...]
-      "workflow": <workflow-struct>
+      "nodes": [<node>, ...],
+      "edges": [<edge>, ...],
+      "workflow": <workflow-struct>,
       "optpb": <string>
     },
   ...
@@ -21,23 +21,24 @@ XDSM diagrams are described as follows:
 ## Nodes
 ```javascript
 {
-  "id": <string>
-  "type": <type>
-  "name": <string>
+  "id": <string>,
+  "type": <type-enum>,
+  "name": <string>,
 }
 ```
-`id` has to be a unique string within the nodes list.
-`type` is a string choosen within: "analysis", "optimization", "mdo", "function", "metamodel"
-`name` label of the node
+* `id` has to be a unique string within the nodes list.
+* `type-enum` is a string choosen within: "analysis", "optimization", "mdo", "function", "metamodel"
+* `name` label of the node
 ## Edges
 ```javascript
 {
-  "from": <node-id>
-  "to": <node-id>
+  "from": <node-id>,
+  "to": <node-id>,
   "name": <string>
 }
 ```
-`node-id` has to correspond to a node identifier `string`
+* `node-id` has to correspond to a node identifier `string`,
+* `name` is the string to be displayed (generally comma separated list of variables names)
 
 ## Workflow
 The `workflow` structure is a nested structure where A, B, C denotes node ids
@@ -64,4 +65,4 @@ meaning the optimizer Opt loops on:
 The `optpb` key exists to pass a description of the optimization problem to be used to be displayed in tooltip-like window when optimization node is clicked (Note: a fixed-width font is used to allow basic formatting).
 
 ## Names basic typesetting 
-Names consists of characters [a-zA-Z0-9,]. A basic typesetting is applied to node and edge names: '_' character is used to subscript and '^' is used to superscript following text.  
+Names consists of characters [a-zA-Z0-9,]. Depending on the configuration (to be described), a basic typesetting can be applied to node and edge names: '_' character is used to subscript and '^' is used to superscript following text.  
