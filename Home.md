@@ -1,6 +1,6 @@
 # XDSMjs
 
-* [[XDMSjs JSON format]]
-* [[XDMSjs configuration]]
+* [[XDSMjs JSON format]]
+* [[XDSMjs configuration]]
 
 
