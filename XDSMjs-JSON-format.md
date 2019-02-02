@@ -65,5 +65,5 @@ meaning the optimizer Opt loops on:
 The `optpb` key exists to pass a description of the optimization problem to be used to be displayed in tooltip-like window when optimization node is clicked (Note: a fixed-width font is used to allow basic formatting).
 
 ## Names basic typesetting 
-Names consists of characters [a-zA-Z0-9,:_]. Depending on the configuration (to be described), a basic typesetting can be applied to node and edge names: '_' character is used to subscript and '^' is used to superscript following text. 
+Names consists of characters [a-zA-Z0-9:\_]. Depending on the configuration (to be described), a basic typesetting can be applied to node and edge names: '_' character is used to subscript and '^' is used to superscript following text. 
 Greek letters and others unicode characters can used in names but have to be specified as HTML unicode numeric references (e.g. <code>&amp;#955;</code> for &#955;)    
