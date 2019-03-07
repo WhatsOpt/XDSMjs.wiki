@@ -1,5 +1,3 @@
-# XDSMjs configuration
-
 XDSM diagram look can be configured through the configuration object given to the `Xdsm` instance. That object is as follows:
 
 ```
