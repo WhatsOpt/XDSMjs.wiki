@@ -24,11 +24,14 @@ XDSM diagrams are described as follows:
   "id": <string>,
   "type": <type-enum>,
   "name": <string>,
+  ["subxdsm"]: <string>, 
 }
 ```
 * `id` has to be a unique string within the nodes list.
-* `type-enum` is a string choosen within: "analysis", "optimization", "mdo", "function", "metamodel"
+* `type-enum` is a string choosen within: "function", "implicit-function", "metamodel", "optimization", "mda", "doe" "sub-optimization", "group", "implicit-group"
 * `name` label of the node
+* For composite node (ie "sub-optimization", "group", "implicit-group"),the property `subxdsm` is used to specify the id of the sub XDSM.
+
 ## Edges
 ```javascript
 {
