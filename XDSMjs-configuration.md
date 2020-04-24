@@ -28,7 +28,7 @@ default_config = {
     + padding: control the spacing between text and boxes borders.
 
 * `config.withDefaultDriver`:
-When set to true, XDSMjs adds an invisible node with <code>id=_U_</code> which can be used to define inputs and outputs of the whole multi-disciplibary analysis.
+When set to true, XDSMjs adds an invisible node with <code>id=\_U\_</code> which can be used to define inputs and outputs of the whole multi-disciplibary analysis.
 
 * `config.withTitleTooltip`:
 When set to true, XDSMjs adds a tooltip to show all variable names within a connection.
