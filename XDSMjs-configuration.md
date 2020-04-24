@@ -12,6 +12,8 @@ default_config = {
       cellsize: {w: 250, h: 75},
       padding: 20,
     },
+    withDefaultDriver: true,
+    withTitleTooltip: true,
 };
 ```
 * `config.labelizer`:
@@ -24,3 +26,10 @@ default_config = {
     + origin.[x,y]: offset for the origin of the diagram
     + cellsize.[w, h]: control the spacing of the node and edges boxes
     + padding: control the spacing between text and boxes borders.
+
+* `config.withDefaultDriver`:
+When set to true, XDSMjs adds an invisible node with <code>id=_U_</code> which can be used to define inputs and outputs of the whole multi-disciplibary analysis.
+
+* `config.withTitleTooltip`:
+When set to true, XDSMjs adds a tooltip to show all variable names within a connection.
+  
