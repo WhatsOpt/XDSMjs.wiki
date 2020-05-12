@@ -2,8 +2,18 @@
 <pre>
     <script type="text/javascript">
         document.addEventListener('DOMContentLoaded', () => {
+            XDSMjs().createXdsm();
+        });
+    </script>
+</pre>
+
+or if you want to configure the display (config) or pass the XDSM data structure (XDSMjs format) via javascript
+
+<pre>
+    <script type="text/javascript">
+        document.addEventListener('DOMContentLoaded', () => {
             let mdo = {nodes: ..., edges: ...}
-            let config = { labelizer: { showNbLinkOnly: true } };
+            let config = { lalelizer: ..., layout: ... };
             XDSMjs(config).createXdsm(mdo);
         });
     </script>
