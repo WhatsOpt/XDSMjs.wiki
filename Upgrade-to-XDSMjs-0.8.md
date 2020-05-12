@@ -8,6 +8,7 @@
         });
     </script>
 </pre>
+
 * Assets were renamed, your html file should be modified accordingly : 
     + <code>build</code> directory is renamed <code>dist</code>
     + <code>xdsm.bundle.js</code> becomes <code>xdsmjs.js</code> 
